@@ -1,6 +1,4 @@
-# Apresentação
-
-[https://lh7-us.googleusercontent.com/docsz/AD_4nXdpqFPwpIZEX05kixBEJcHfIXKp1Q62zPAgYe6rkO_xGvg-EoCAjtSV4iwwR00LPEw_kc3leLTa-26SlPnQsBGkbeC4FeNVvnroqJD47JRC-bfV8JhyTtkx67O_e0riJk22vAxy7ICLAMebNWiY83n41N8?key=pfkJYUhEP7R-pr1DtQe_BQ](https://lh7-us.googleusercontent.com/docsz/AD_4nXdpqFPwpIZEX05kixBEJcHfIXKp1Q62zPAgYe6rkO_xGvg-EoCAjtSV4iwwR00LPEw_kc3leLTa-26SlPnQsBGkbeC4FeNVvnroqJD47JRC-bfV8JhyTtkx67O_e0riJk22vAxy7ICLAMebNWiY83n41N8?key=pfkJYUhEP7R-pr1DtQe_BQ)
+<img src="https://escolaeducacao.com.br/wp-content/uploads/2018/08/intituto-federal-maranhao-ifma-cursos.png" height="140">
 
 ### **Alunos:** Pedro Henrique Aguiar Brito dos Santos
 
@@ -10,7 +8,7 @@
 
 ### **Curso:** Bacharelado em Ciência da Computação - 7º Período
 
-# **Windows Server - Implementação**
+# <div align="center">Implementação Windows Server</div>
 
 ## **1. Introdução**
 
