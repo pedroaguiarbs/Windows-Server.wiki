@@ -1,8 +1,8 @@
 <img src="https://escolaeducacao.com.br/wp-content/uploads/2018/08/intituto-federal-maranhao-ifma-cursos.png" height="140">
 
-### **Alunos:** Pedro Henrique Aguiar Brito dos Santos
+#### Academico: [Pedro Henrique Aguiar Brito dos Santos](https://github.com/pedroaguiarbs)
 
-### **Professor:** Paulo Henrique S. Barbosa
+#### Professor: [Paulo Henrique S. Barbosa](https://github.com/agenteph)
 
 ### **Disciplina:** Redes de Computadores II
 
